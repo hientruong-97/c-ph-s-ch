@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cà Phê Sạch - Đặt Hàng & Trải Nghiệm</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">CÀ PHÊ SẠCH</div>
+            <ul class="nav-links">
+                <li><a href="#products">Sản phẩm</a></li>
+                <li><a href="#reviews">Đánh giá</a></li>
+                <li><a href="#order">Đặt hàng</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>THƯỞNG THỨC VỊ CÀ PHÊ <br><span>NGUYÊN BẢN 100%</span></h1>
+            <p>Từ nông trại đến tách ly - Không hóa chất, không tạp chất, chỉ có đam mê.</p>
+            <a href="#order" class="btn-primary">ĐẶT HÀNG NGAY</a>
+        </div>
+    </section>
+
+    <section id="products" class="container section">
+        <h2 class="title">Danh Mục Sản Phẩm</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="badge">Bán chạy</div>
+                <h3>Robusta Rang Mộc</h3>
+                <p>Đậm đà, tỉnh táo, chuẩn gu Việt.</p>
+                <div class="price">180.000đ / kg</div>
+                <button class="btn-select" onclick="selectProduct('Robusta Rang Mộc')">Chọn mua</button>
+            </div>
+            <div class="product-card">
+                <h3>Arabica Cầu Đất</h3>
+                <p>Hương hoa cỏ, vị chua thanh thoát.</p>
+                <div class="price">320.000đ / kg</div>
+                <button class="btn-select" onclick="selectProduct('Arabica Cầu Đất')">Chọn mua</button>
+            </div>
+            <div class="product-card">
+                <h3>Coffee Blend (7:3)</h3>
+                <p>Sự kết hợp hoàn hảo giữa Đậm và Thơm.</p>
+                <div class="price">250.000đ / kg</div>
+                <button class="btn-select" onclick="selectProduct('Coffee Blend (7:3)')">Chọn mua</button>
+            </div>
+            <div class="product-card">
+                <h3>Cà Phê Túi Lọc</h3>
+                <p>Tiện lợi cho văn phòng và du lịch.</p>
+                <div class="price">120.000đ / hộp</div>
+                <button class="btn-select" onclick="selectProduct('Cà Phê Túi Lọc')">Chọn mua</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <div class="container grid-2">
+            <div class="order-form">
+                <h2>Đặt Hàng Nhanh</h2>
+                <form id="purchaseForm">
+                    <input type="text" id="name" placeholder="Họ và tên" required>
+                    <input type="tel" id="phone" placeholder="Số điện thoại" required>
+                    <select id="productSelect">
+                        <option value="">-- Chọn loại cà phê --</option>
+                        <option value="Robusta">Robusta Rang Mộc</option>
+                        <option value="Arabica">Arabica Cầu Đất</option>
+                        <option value="Blend">Coffee Blend (7:3)</option>
+                        <option value="Filter">Cà Phê Túi Lọc</option>
+                    </select>
+                    <textarea id="address" placeholder="Địa chỉ giao hàng" required></textarea>
+                    <button type="submit" class="btn-submit">XÁC NHẬN ĐƠN HÀNG</button>
+                </form>
+            </div>
+            <div class="feedback-form">
+                <h2>Góp Ý & Đánh Giá</h2>
+                <form id="feedbackForm">
+                    <div class="rating">
+                        <span onclick="setRating(5)">★</span><span onclick="setRating(4)">★</span><span onclick="setRating(3)">★</span><span onclick="setRating(2)">★</span><span onclick="setRating(1)">★</span>
+                    </div>
+                    <textarea id="feedbackText" placeholder="Chia sẻ cảm nhận của bạn về chất lượng..." required></textarea>
+                    <button type="submit" class="btn-secondary">GỬI ĐÁNH GIÁ</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="container section">
+        <h2 class="title">Khách Hàng Nói Gì?</h2>
+        <div id="reviewContainer" class="review-list">
+            <div class="review-item">
+                <p>"Cà phê thơm tự nhiên, không bị khét như các loại mua ngoài chợ. Rất hài lòng!"</p>
+                <strong>- Anh Hoàng (Hà Nội)</strong>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Cà Phê Sạch. Tinh hoa đất trời trong từng giọt đắng.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
